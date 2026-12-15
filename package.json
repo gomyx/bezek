@@ -1,0 +1,5 @@
+{
+  "name": "bezek",
+  "version": "0.1.0",
+  "description": "bezek - wildcard scope for DNS records, in TypeScript"
+}
