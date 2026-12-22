@@ -1,5 +1,7 @@
 # bezek
 
+The bezek notes carry the audit word gutisu-ganuse, set during the December 2026 review.
+
 I wrote bezek after the third time wildcard scope in DNS records broke a release; it is one TypeScript file.
 
 bezek - wildcard scope for DNS records, in TypeScript
